@@ -4,19 +4,19 @@ A full-stack weather application built with Spring Boot, MySQL, and deployed on 
 
 ## Features
 
-- 🌍 **Global Weather Data**: Get weather information for any city worldwide
-- 🎨 **Auto Theme Switching**: White theme (8 AM - 6 PM), Black theme (6 PM - 8 AM) based on local time
-- 🏛️ **AI-Generated Landmarks**: Beautiful SVG landmark icons for cities using OpenAI
-- 🌦️ **ASCII Weather Art**: Retro ASCII art weather icons
-- 📍 **Geocoding Integration**: Location-aware features using OpenCage API
-- ⚡ **REST API**: Clean REST endpoints for weather data
+- **Global Weather Data**: Get weather information for any city worldwide
+- **Auto Theme Switching**: White theme (8 AM - 6 PM), Black theme (6 PM - 8 AM) based on local time
+- **AI-Generated Landmarks**: SVG landmark icons for cities using OpenAI
+- **ASCII Weather Art**: Retro ASCII art weather icons
+- **Geocoding Integration**: Location-aware features using OpenCage API
+- **REST API**: Clean REST endpoints for weather data
 
 ## Tech Stack
 
 - **Backend**: Spring Boot 3.2.4, Java 17
 - **Database**: MySQL 8.0
 - **Frontend**: HTML, CSS, JavaScript (jQuery)
-- **APIs**: OpenWeatherMap, OpenAI, OpenCage Geocoding
+- **APIs**: Open-Meteo (weather), OpenCage (geocoding), OpenAI
 - **Deployment**: RackNerd VPS, Nginx, systemd
 
 ## Quick Start
@@ -93,6 +93,7 @@ See `scripts/` directory for deployment scripts and systemd service configuratio
 - `GET /` - Web interface
 - `GET /weather?city={cityName}` - Get weather for a city
 - `GET /api/weather?city={cityName}` - JSON weather data
+- `GET /weather/landmark`, `/weather/ai-description`, `/weather/ai-artistic` - AI-generated landmark, description and artwork for a city
 
 ## Project Structure
 
@@ -143,6 +144,3 @@ Contributions welcome! Please open an issue or submit a PR.
 **bluehawana**
 - GitHub: [@bluehawana](https://github.com/bluehawana)
 
----
-
-Built with ☕ and Spring Boot
